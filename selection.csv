@@ -1,0 +1,102 @@
+name,condition,initial_links,ratio,mode,n_mode,fitness,run,seed,seed_fallback,ep_mode,ep_x,ep_steps,ep_modes_42_46,match_seeds
+coevo_l1_r0.5_rotate,co_evolution,1,0.5,rotate,2,3575.2001906399173,leg_1_50_0605001849_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,198.7868639839114,1000,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l1_r0.5_walk,co_evolution,1,0.5,walk,7,2460.7178152895262,leg_1_50_0603033612_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,77.85141586604873,1000,walk walk walk walk rotate,42 43 44 45
+coevo_l1_r0.75_walk,co_evolution,1,0.75,walk,9,2629.949333027707,leg_1_75_0607145641_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,84.78004856312108,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l1_r1_walk,co_evolution,1,1,walk,9,7094.98267735552,leg_1_100_0609144227_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,217.89977658261284,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l1_r1.5_walk,co_evolution,1,1.5,walk,9,8731.68119294797,leg_1_150_0607010602_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,248.70602701715072,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l1_r2_walk,co_evolution,1,2,walk,9,8351.386767617854,leg_1_200_0608221935_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,238.5317573340308,1000,walk fall walk walk inactive,42 44 45
+coevo_l2_r0.5_rotate,co_evolution,2,0.5,rotate,9,4743.029844451264,leg_2_50_0606005843_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,197.8304059314983,1000,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l2_r0.75_walk,co_evolution,2,0.75,walk,9,2653.8846401032483,leg_2_75_0606045928_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,79.91793228836023,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l2_r1_walk,co_evolution,2,1,walk,9,6472.195437086938,leg_2_100_0608174832_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,189.66165469745485,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l2_r1.5_walk,co_evolution,2,1.5,walk,9,8220.978243999432,leg_2_150_0609223236_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,234.1166545802744,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l2_r2_walk,co_evolution,2,2,walk,9,8614.296906933936,leg_2_200_0601233555_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,253.9478006978245,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l3_r0.5_rotate,co_evolution,3,0.5,rotate,9,4400.0834616432985,leg_3_50_0603055655_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,192.79326130140976,1000,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l3_r0.75_rotate,co_evolution,3,0.75,rotate,3,790.4879910162235,leg_3_75_0606175109_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,71.25488891199589,176,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l3_r0.75_walk,co_evolution,3,0.75,walk,6,2652.39425396179,leg_3_75_0529112127_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,10.653936688769324,78,walk walk walk walk walk,42 43 44 45 46
+coevo_l3_r1_walk,co_evolution,3,1,walk,9,6590.523111858083,leg_3_100_0604110812_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,186.55150476479665,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l3_r1.5_jump,co_evolution,3,1.5,jump,3,676.085098742688,leg_3_150_0606162739_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,46.54342647405344,99,jump jump jump jump jump,42 43 44 45 46
+coevo_l3_r1.5_walk,co_evolution,3,1.5,walk,6,7321.777720893978,leg_3_150_0602204011_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,204.2704483035086,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l3_r2_jump,co_evolution,3,2,jump,8,944.0954145110538,leg_3_200_0604175547_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,63.382399049260265,110,jump jump jump jump jump,42 43 44 45 46
+coevo_l3_r2_walk,co_evolution,3,2,walk,1,7446.192372899682,leg_3_200_0603195123_fw0.9_aw0.1_cw5.0_pop32_walk,42,False,walk,214.62160046536988,1000,walk walk walk walk walk,42 43 44 45 46
+coevo_l4_r0.5_jump,co_evolution,4,0.5,jump,3,614.66144196859,leg_4_50_0604022215_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,75.7599715088548,146,jump jump jump jump jump,42 43 44 45 46
+coevo_l4_r0.5_rotate,co_evolution,4,0.5,rotate,6,2974.4979645164067,leg_4_50_0608221906_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,235.51014626483013,1000,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l4_r0.75_jump,co_evolution,4,0.75,jump,2,981.689787669155,leg_4_75_0530012631_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,48.2025503356594,83,jump jump jump jump jump,42 43 44 45 46
+coevo_l4_r0.75_rotate,co_evolution,4,0.75,rotate,7,861.0543911550285,leg_4_75_0604163341_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,13.478367917521975,188,rotate jump fall rotate rotate,42 45 46
+coevo_l4_r1_jump,co_evolution,4,1,jump,8,977.571706463114,leg_4_100_0604055046_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,56.41189365387334,101,jump jump jump jump jump,42 43 44 45 46
+coevo_l4_r1_rotate,co_evolution,4,1,rotate,1,732.4638799998789,leg_4_100_0606015705_fw0.9_aw0.1_cw5.0_pop32_rotate,42,False,rotate,18.62960724668403,59,rotate rotate rotate rotate rotate,42 43 44 45 46
+coevo_l4_r1.5_jump,co_evolution,4,1.5,jump,9,1296.5872136830185,leg_4_150_0606212341_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,75.74171235206911,105,jump jump jump jump jump,42 43 44 45 46
+coevo_l4_r2_jump,co_evolution,4,2,jump,9,1333.3935489093806,leg_4_200_0607025728_fw0.9_aw0.1_cw5.0_pop32_jump,42,False,jump,79.99595076383136,110,jump jump jump jump jump,42 43 44 45 46
+ctrl_l1_r0.5_inactive,control_only,1,0.5,inactive,6,81.99782478058651,leg_1_50_0712202526_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,inactive,3.804982951818609,53,inactive rotate fall fall fall,42
+ctrl_l1_r0.5_rotate,control_only,1,0.5,rotate,3,85.0151770014148,leg_1_50_0712092612_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_inactive,43,False,rotate,6.015751405481012,53,fall rotate rotate fall rotate,43 44 46
+ctrl_l1_r0.75_walk,control_only,1,0.75,walk,9,2675.2087671382665,leg_1_75_0703081753_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,82.44202608684384,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l1_r1_walk,control_only,1,1,walk,9,6464.598010151308,leg_1_100_0712022714_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,185.0655502775107,1000,walk fall walk walk walk,42 44 45 46
+ctrl_l1_r1.5_walk,control_only,1,1.5,walk,9,7191.847689435992,leg_1_150_0705072022_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,213.3218599779479,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l1_r2_walk,control_only,1,2,walk,9,7335.84891091324,leg_1_200_0709005911_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,206.45504290625928,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l2_r0.5_rotate,control_only,2,0.5,rotate,6,1898.10809324,leg_2_50_0707193604_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_rotate,42,False,rotate,163.99845326560097,1000,rotate rotate rotate rotate rotate,42 43 44 45 46
+ctrl_l2_r0.5_walk,control_only,2,0.5,walk,3,1777.5173259538794,leg_2_50_0704191638_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,43,False,walk,120.31921950751044,752,rotate walk walk walk jump,43 44 45
+ctrl_l2_r0.75_walk,control_only,2,0.75,walk,9,5613.09825261508,leg_2_75_0704225433_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,167.00294805121914,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l2_r1_jump,control_only,2,1,jump,1,2180.358512502595,leg_2_100_0705221012_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,43,False,jump,160.50596161481167,631,walk jump walk jump fall,43 45
+ctrl_l2_r1_walk,control_only,2,1,walk,8,4807.642007122359,leg_2_100_0706165102_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,43,False,walk,166.53529633880933,1000,fall walk walk walk walk,43 44 45 46
+ctrl_l2_r1.5_walk,control_only,2,1.5,walk,9,7283.187504362669,leg_2_150_0703130955_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,258.1197424498363,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l2_r2_walk,control_only,2,2,walk,9,4104.821960129568,leg_2_200_0707195800_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk,42,False,walk,189.8956772191437,1000,walk walk walk walk walk,42 43 44 45 46
+ctrl_l3_r0.5_jump,control_only,3,0.5,jump,1,920.2210009446524,leg_3_50_0707045502_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,20.557597124396302,94,jump jump jump jump jump,42 43 44 45 46
+ctrl_l3_r0.5_rotate,control_only,3,0.5,rotate,8,1539.5355337788849,leg_3_50_0703232235_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_rotate,42,False,rotate,66.18966581880127,1000,rotate rotate rotate jump inactive,42 43 44
+ctrl_l3_r0.75_rotate,control_only,3,0.75,rotate,9,670.44894347988,leg_3_75_0708175107_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,rotate,29.08238363908728,175,rotate rotate rotate rotate jump,42 43 44 45
+ctrl_l3_r1_jump,control_only,3,1,jump,5,1090.8099002519818,leg_3_100_0706112239_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,43,False,jump,83.43308596543883,590,walk jump walk jump jump,43 45 46
+ctrl_l3_r1_rotate,control_only,3,1,rotate,4,557.4604895110856,leg_3_100_0706143743_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_rotate,42,False,rotate,38.88245690148853,102,rotate rotate fall rotate rotate,42 43 45 46
+ctrl_l3_r1.5_jump,control_only,3,1.5,jump,9,784.6438733283715,leg_3_150_0703105121_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,60.308300681490536,172,jump jump jump jump jump,42 43 44 45 46
+ctrl_l3_r2_jump,control_only,3,2,jump,9,786.029822757516,leg_3_200_0702102429_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,48.58761794080466,83,jump jump jump jump jump,42 43 44 45 46
+ctrl_l4_r0.5_jump,control_only,4,0.5,jump,2,943.493160265091,leg_4_50_0704155124_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,41.28612666753682,165,jump jump rotate jump rotate,42 43 45
+ctrl_l4_r0.5_rotate,control_only,4,0.5,rotate,7,1165.9922676298634,leg_4_50_0702203409_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,43,False,rotate,72.19974340982036,151,jump rotate rotate jump fall,43 44
+ctrl_l4_r0.75_jump,control_only,4,0.75,jump,2,911.4559755406262,leg_4_75_0711213637_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,67.3722672187288,177,jump jump jump jump jump,42 43 44 45 46
+ctrl_l4_r0.75_rotate,control_only,4,0.75,rotate,7,1434.1420382494052,leg_4_75_0708045742_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_rotate,42,False,rotate,112.94434004251605,170,rotate rotate rotate rotate rotate,42 43 44 45 46
+ctrl_l4_r1_jump,control_only,4,1,jump,9,974.9027512266396,leg_4_100_0708032107_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,43,False,jump,45.31109739075197,107,inactive jump jump jump jump,43 44 45 46
+ctrl_l4_r1.5_jump,control_only,4,1.5,jump,9,1113.08993766895,leg_4_150_0706015638_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,73.58670258925012,114,jump jump jump jump jump,42 43 44 45 46
+ctrl_l4_r2_jump,control_only,4,2,jump,9,1251.6800111435812,leg_4_200_0704053643_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump,42,False,jump,92.10438057881566,125,jump jump jump jump jump,42 43 44 45 46
+morph_l1_r0.5_rotate,morphology_only,1,0.5,rotate,1,1408.844217401245,leg_1_50_0615041004_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,43,False,rotate,127.71019481130028,1000,jump rotate rotate rotate rotate,43 44 45 46
+morph_l1_r0.5_walk,morphology_only,1,0.5,walk,8,1150.4741695029509,leg_1_50_0612033914_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,35.18009110695484,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l1_r0.75_inactive,morphology_only,1,0.75,inactive,2,206.14308508778004,leg_1_75_0624062726_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,inactive,0.4609183969709324,1000,inactive fall inactive inactive inactive,42 44 45 46
+morph_l1_r0.75_walk,morphology_only,1,0.75,walk,7,1736.4253723976108,leg_1_75_0615215955_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,50.33774108772936,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l1_r1_inactive,morphology_only,1,1,inactive,2,206.1918855696763,leg_1_100_0613114133_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,inactive,0.3496396149395933,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l1_r1_jump,morphology_only,1,1,jump,1,269.9898624190426,leg_1_100_0614080955_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,jump,14.865806274269271,172,jump walk jump jump walk,42 44 45
+morph_l1_r1_walk,morphology_only,1,1,walk,6,2059.3115425774427,leg_1_100_0614052909_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,64.15911009844322,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l1_r1.5_walk,morphology_only,1,1.5,walk,9,1577.6250234591776,leg_1_150_0612133049_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,60.036327577906704,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l1_r2_inactive,morphology_only,1,2,inactive,1,208.73820688517293,leg_1_200_0619132818_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,inactive,0.4611881019234349,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l1_r2_jump,morphology_only,1,2,jump,2,743.2713938812622,leg_1_200_0618123622_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,30.332163158503555,69,jump jump jump jump jump,42 43 44 45 46
+morph_l1_r2_walk,morphology_only,1,2,walk,6,992.4515679668908,leg_1_200_0614061314_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,57.36172810816748,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l2_r0.5_inactive,morphology_only,2,0.5,inactive,1,213.98674757886735,leg_2_50_0616095423_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,inactive,-0.000482774346666,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l2_r0.5_jump,morphology_only,2,0.5,jump,1,357.16644795763204,leg_2_50_0613162455_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,jump,10.245364153527351,43,jump walk walk fall jump,42 46
+morph_l2_r0.5_walk,morphology_only,2,0.5,walk,7,810.5802788081216,leg_2_50_0614190511_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,35.89453614805929,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l2_r0.75_inactive,morphology_only,2,0.75,inactive,2,210.9946106046894,leg_2_75_0616053851_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,inactive,0.9134773813298802,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l2_r0.75_walk,morphology_only,2,0.75,walk,7,1345.1877970459452,leg_2_75_0617134031_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,65.19979919894787,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l2_r1_inactive,morphology_only,2,1,inactive,1,203.95840221990807,leg_2_100_0615234827_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,inactive,0.2421414461199166,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l2_r1_walk,morphology_only,2,1,walk,8,521.5865461110393,leg_2_100_0621024530_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,34.13528722309703,705,walk walk walk walk inactive,42 43 44 45
+morph_l2_r1.5_inactive,morphology_only,2,1.5,inactive,4,207.5749953879776,leg_2_150_0613195354_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,inactive,0.4489720736000994,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l2_r1.5_jump,morphology_only,2,1.5,jump,1,1589.611474202955,leg_2_150_0614074548_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,88.49431295050611,130,jump jump jump jump jump,42 43 44 45 46
+morph_l2_r1.5_rotate,morphology_only,2,1.5,rotate,1,375.12547323282087,leg_2_150_0617234631_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,43,False,rotate,9.13398902843904,1000,inactive rotate rotate fall rotate,43 44 46
+morph_l2_r1.5_walk,morphology_only,2,1.5,walk,3,1806.4060664854069,leg_2_150_0613063000_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,51.71214018414441,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l2_r2_jump,morphology_only,2,2,jump,6,687.7468537885559,leg_2_200_0615234737_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,170.97841279689368,623,jump jump jump walk jump,42 43 44 46
+morph_l2_r2_rotate,morphology_only,2,2,rotate,1,379.7380859361271,leg_2_200_0614101136_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,rotate,32.123602280093515,508,rotate walk jump rotate rotate,42 45 46
+morph_l2_r2_walk,morphology_only,2,2,walk,2,813.1814547975389,leg_2_200_0623093202_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,28.28856433947478,1000,walk walk walk walk walk,42 43 44 45 46
+morph_l3_r0.5_jump,morphology_only,3,0.5,jump,4,1202.216228282244,leg_3_50_0612233312_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,81.49383256920004,431,jump jump inactive rotate jump,42 43 46
+morph_l3_r0.5_rotate,morphology_only,3,0.5,rotate,4,423.5352256930474,leg_3_50_0614152351_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,rotate,25.60767118133028,457,rotate fall rotate jump fall,42 44
+morph_l3_r0.5_walk,morphology_only,3,0.5,walk,1,443.37885050098265,leg_3_50_0616191120_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,11.378380855538513,199,walk inactive inactive rotate walk,42 46
+morph_l3_r0.75_jump,morphology_only,3,0.75,jump,3,283.5897660347563,leg_3_75_0614020348_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,13.980523715981382,58,jump jump jump jump jump,42 43 44 45 46
+morph_l3_r0.75_rotate,morphology_only,3,0.75,rotate,3,522.5842896006234,leg_3_75_0624105148_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,42,False,rotate,18.390920494081552,80,rotate jump rotate rotate rotate,42 44 45 46
+morph_l3_r0.75_walk,morphology_only,3,0.75,walk,3,378.7295747906442,leg_3_75_0618022312_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,24.36010480817622,220,walk walk walk walk walk,42 43 44 45 46
+morph_l3_r1_jump,morphology_only,3,1,jump,5,397.90960081391074,leg_3_100_0615010219_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,43,False,jump,58.1849159658531,141,fall jump jump fall fall,43 44
+morph_l3_r1_walk,morphology_only,3,1,walk,4,495.34791438034944,leg_3_100_0613074713_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,43,False,walk,30.125631504217363,1000,rotate walk walk inactive walk,43 44 46
+morph_l3_r1.5_jump,morphology_only,3,1.5,jump,7,1331.5622763657525,leg_3_150_0623001539_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,44,False,jump,280.74175493271184,982,inactive fall jump jump jump,44 45 46
+morph_l3_r1.5_walk,morphology_only,3,1.5,walk,2,725.587472287895,leg_3_150_0615082202_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,37.063025725641246,602,walk walk walk rotate walk,42 43 44 46
+morph_l3_r2_jump,morphology_only,3,2,jump,8,1146.519706792534,leg_3_200_0616181758_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,83.73040171522715,122,jump jump jump jump jump,42 43 44 45 46
+morph_l3_r2_walk,morphology_only,3,2,walk,1,489.50960727914907,leg_3_200_0616202500_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,12.54078745316298,1000,walk walk walk walk jump,42 43 44 45
+morph_l4_r0.5_inactive,morphology_only,4,0.5,inactive,1,258.7638367522592,leg_4_50_0612212054_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,42,False,inactive,0.4278637980125417,62,inactive rotate inactive fall rotate,42 44
+morph_l4_r0.5_jump,morphology_only,4,0.5,jump,3,528.298770693665,leg_4_50_0618175058_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,25.80304290373224,105,jump jump jump fall jump,42 43 44 46
+morph_l4_r0.5_rotate,morphology_only,4,0.5,rotate,5,1101.8135131732358,leg_4_50_0615141547_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,42,False,rotate,162.08666698486343,630,rotate jump rotate fall rotate,42 44 46
+morph_l4_r0.75_jump,morphology_only,4,0.75,jump,3,793.9131276189466,leg_4_75_0611152147_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,52.098668090315954,128,jump jump jump jump jump,42 43 44 45 46
+morph_l4_r0.75_rotate,morphology_only,4,0.75,rotate,5,902.8245217591276,leg_4_75_0622220051_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate,42,False,rotate,36.51778951618924,100,rotate rotate rotate rotate rotate,42 43 44 45 46
+morph_l4_r0.75_walk,morphology_only,4,0.75,walk,1,361.7212607952706,leg_4_75_0615020450_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk,42,False,walk,38.032471281695855,294,walk walk walk walk rotate,42 43 44 45
+morph_l4_r1_jump,morphology_only,4,1,jump,9,765.1655958996353,leg_4_100_0613002412_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,22.634438216778737,64,jump jump walk jump jump,42 43 45 46
+morph_l4_r1.5_inactive,morphology_only,4,1.5,inactive,1,204.93001932378385,leg_4_150_0612025403_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive,42,False,inactive,0.2810638058422352,1000,inactive inactive inactive inactive inactive,42 43 44 45 46
+morph_l4_r1.5_jump,morphology_only,4,1.5,jump,8,607.4571497990128,leg_4_150_0612110743_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,52.391978109084704,91,jump jump jump jump jump,42 43 44 45 46
+morph_l4_r2_jump,morphology_only,4,2,jump,9,674.7442714012723,leg_4_200_0614045430_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump,42,False,jump,61.530799068157016,99,jump jump jump jump jump,42 43 44 45 46

@@ -1,0 +1,25 @@
+{
+ "name": "coevo_l1_r0.5_walk",
+ "run": "leg_1_50_0603033612_fw0.9_aw0.1_cw5.0_pop32_walk",
+ "mode": "walk",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 77.38316038575776,
+  "rise": 0.0031585387829383693,
+  "abs_turns": 0.7661069111231069,
+  "steps": 1000,
+  "ep_mode": "walk"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 77.38316038575776,
+   "rise": 0.0031585387829383693,
+   "abs_turns": 0.7661069111231069,
+   "steps": 1000,
+   "ep_mode": "walk"
+  }
+ ],
+ "csv_ep_modes_42_46": "walk walk walk walk rotate"
+}

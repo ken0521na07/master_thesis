@@ -1,0 +1,25 @@
+{
+ "name": "coevo_l3_r0.75_rotate",
+ "run": "leg_3_75_0606175109_fw0.9_aw0.1_cw5.0_pop32_rotate",
+ "mode": "rotate",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 52.36914039632492,
+  "rise": 4.476564134351072,
+  "abs_turns": 55.4557193870364,
+  "steps": 176,
+  "ep_mode": "rotate"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 52.36914039632492,
+   "rise": 4.476564134351072,
+   "abs_turns": 55.4557193870364,
+   "steps": 176,
+   "ep_mode": "rotate"
+  }
+ ],
+ "csv_ep_modes_42_46": "rotate rotate rotate rotate rotate"
+}

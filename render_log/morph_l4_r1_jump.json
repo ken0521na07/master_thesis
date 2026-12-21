@@ -1,0 +1,25 @@
+{
+ "name": "morph_l4_r1_jump",
+ "run": "leg_4_100_0613002412_fw0.9_aw0.1_cw5.0_pop32_morphonly_jump",
+ "mode": "jump",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 22.638561572104,
+  "rise": 6.143202532851134,
+  "abs_turns": 3.163570741914815,
+  "steps": 64,
+  "ep_mode": "jump"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 22.638561572104,
+   "rise": 6.143202532851134,
+   "abs_turns": 3.163570741914815,
+   "steps": 64,
+   "ep_mode": "jump"
+  }
+ ],
+ "csv_ep_modes_42_46": "jump jump walk jump jump"
+}

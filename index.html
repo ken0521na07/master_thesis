@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>形態と制御の共進化：結果の動画</title>
+<!-- 論文名が決まったら title を書き換える -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>形態と制御の共進化：結果の動画</h1>
+  <!-- ここに論文名・著者名・所属を書く。例：
+  <p class="meta">論文名：……<br>著者：……（所属：……）</p>
+  -->
+  <nav><a href="#coevo">共進化</a> <a href="#ctrl">制御のみの進化</a> <a href="#morph">形態のみの進化</a></nav>
+</header>
+<main>
+  <section id="about">
+    <h2>この動画について</h2>
+    <p>2 次元の物理シミュレーション（MuJoCo）の中で、仮想生物の形態（胴体とリンクの木構造）と制御（強化学習 TD3 で学習する方策）を進化させた結果です。集団は 32 個体で、30 世代進化させました。初期形態は、初期のリンク数 1〜4 本と、胴体とリンクの長さの比 0.5、0.75、1、1.5、2 の組み合わせの 20 通りで、各初期形態から 9 試行ずつ行いました。</p>
+    <p>どの動画も、試行の第 30 世代で 1 位の個体の 1 エピソードです。各試行の移動様式（Walk、Rotate、Jump、動かない）は、seed を変えた 5 エピソードの判定の多数決で決めています。初期形態ごとに 9 試行を移動様式で分け、移動様式ごとに適応度（第 30 世代の集団の最良値）が最も高い試行を 1 つ選びました。括弧内は、その移動様式になった試行の数です。動画のエピソードには、試行の移動様式と同じに判定された seed を使っています。</p>
+    <p>表は論文のバブル図と同じ並びで、行が初期のリンク数、列が胴体とリンクの長さの比です。幅の狭い画面では初期形態ごとに縦に並びます。</p>
+    <h3>条件</h3>
+    <dl>
+      <dt>共進化</dt><dd>形態と制御の両方を進化させます。形態には変異を加え、制御の重みは親から受け継いで学習を続けます。</dd>
+      <dt>制御のみの進化</dt><dd>形態を変異させません。初期形態のまま、制御の重みを受け継いで学習を続けます。</dd>
+      <dt>形態のみの進化</dt><dd>形態は変異させますが、制御の重みを受け継ぎません。各世代でランダムな重みから学習します。</dd>
+    </dl>
+    <h3>描き方</h3>
+    <ul>
+      <li>真横から見た 2 次元の図です（遠近のない正射影）。影や光沢はつけていません。</li>
+      <li>胴体は濃い灰色、脚のリンクは 2 色の橙で交互に塗り分けています。</li>
+      <li>カメラは胴体の左右の位置に合わせて動きます。胴体が高く上がったときは上下にも動くため、床が画面から外れることがあります。</li>
+      <li>床の目盛りは 1 m ごと、長い目盛りは 10 m ごとです。どの動画も同じ縮尺です。</li>
+      <li>実時間で再生します。1 エピソードは最長 1000 制御ステップ（50 秒）で、転倒などで早く終わることがあります。</li>
+      <li>動画は音声なしで、再生すると繰り返します。</li>
+    </ul>
+    <p class="legend"><span class="mk walk"></span>Walk <span class="mk rotate"></span>Rotate <span class="mk jump"></span>Jump <span class="mk inactive"></span>動かない</p>
+  </section>
+  <section id="coevo">
+    <h2>共進化</h2>
+    <p>形態と制御の両方を進化させます。形態には変異を加え、制御の重みは親から受け継いで学習を続けます。動画は 27 本です。</p>
+    <div class="grid">
+      <div class="corner">リンク数＼比</div>
+      <div class="col-head">比 0.5</div>
+      <div class="col-head">比 0.75</div>
+      <div class="col-head">比 1</div>
+      <div class="col-head">比 1.5</div>
+      <div class="col-head">比 2</div>
+      <div class="row-head">1 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r0.5_walk.mp4" poster="posters/coevo_l1_r0.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r0.5_rotate.mp4" poster="posters/coevo_l1_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r0.75_walk.mp4" poster="posters/coevo_l1_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r1_walk.mp4" poster="posters/coevo_l1_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r1.5_walk.mp4" poster="posters/coevo_l1_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/coevo_l1_r2_walk.mp4" poster="posters/coevo_l1_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">2 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l2_r0.5_rotate.mp4" poster="posters/coevo_l2_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/coevo_l2_r0.75_walk.mp4" poster="posters/coevo_l2_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/coevo_l2_r1_walk.mp4" poster="posters/coevo_l2_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l2_r1.5_walk.mp4" poster="posters/coevo_l2_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/coevo_l2_r2_walk.mp4" poster="posters/coevo_l2_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">3 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r0.5_rotate.mp4" poster="posters/coevo_l3_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r0.75_walk.mp4" poster="posters/coevo_l3_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 6）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r0.75_rotate.mp4" poster="posters/coevo_l3_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 3）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r1_walk.mp4" poster="posters/coevo_l3_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r1.5_walk.mp4" poster="posters/coevo_l3_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 6）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r1.5_jump.mp4" poster="posters/coevo_l3_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 3）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r2_walk.mp4" poster="posters/coevo_l3_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l3_r2_jump.mp4" poster="posters/coevo_l3_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 8）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">4 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r0.5_rotate.mp4" poster="posters/coevo_l4_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 6）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r0.5_jump.mp4" poster="posters/coevo_l4_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 3）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r0.75_rotate.mp4" poster="posters/coevo_l4_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r0.75_jump.mp4" poster="posters/coevo_l4_r0.75_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r1_rotate.mp4" poster="posters/coevo_l4_r1_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r1_jump.mp4" poster="posters/coevo_l4_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 8）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r1.5_jump.mp4" poster="posters/coevo_l4_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/coevo_l4_r2_jump.mp4" poster="posters/coevo_l4_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="ctrl">
+    <h2>制御のみの進化</h2>
+    <p>形態を変異させません。初期形態のまま、制御の重みを受け継いで学習を続けます。動画は 27 本です。</p>
+    <div class="grid">
+      <div class="corner">リンク数＼比</div>
+      <div class="col-head">比 0.5</div>
+      <div class="col-head">比 0.75</div>
+      <div class="col-head">比 1</div>
+      <div class="col-head">比 1.5</div>
+      <div class="col-head">比 2</div>
+      <div class="row-head">1 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r0.5_rotate.mp4" poster="posters/ctrl_l1_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r0.5_inactive.mp4" poster="posters/ctrl_l1_r0.5_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 6）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r0.75_walk.mp4" poster="posters/ctrl_l1_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r1_walk.mp4" poster="posters/ctrl_l1_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r1.5_walk.mp4" poster="posters/ctrl_l1_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l1_r2_walk.mp4" poster="posters/ctrl_l1_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">2 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r0.5_walk.mp4" poster="posters/ctrl_l2_r0.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r0.5_rotate.mp4" poster="posters/ctrl_l2_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 6）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r0.75_walk.mp4" poster="posters/ctrl_l2_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r1_walk.mp4" poster="posters/ctrl_l2_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 8）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r1_jump.mp4" poster="posters/ctrl_l2_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r1.5_walk.mp4" poster="posters/ctrl_l2_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l2_r2_walk.mp4" poster="posters/ctrl_l2_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">3 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r0.5_rotate.mp4" poster="posters/ctrl_l3_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 8）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r0.5_jump.mp4" poster="posters/ctrl_l3_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r0.75_rotate.mp4" poster="posters/ctrl_l3_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r1_rotate.mp4" poster="posters/ctrl_l3_r1_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 4）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r1_jump.mp4" poster="posters/ctrl_l3_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 5）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r1.5_jump.mp4" poster="posters/ctrl_l3_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l3_r2_jump.mp4" poster="posters/ctrl_l3_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">4 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r0.5_rotate.mp4" poster="posters/ctrl_l4_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r0.5_jump.mp4" poster="posters/ctrl_l4_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r0.75_rotate.mp4" poster="posters/ctrl_l4_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r0.75_jump.mp4" poster="posters/ctrl_l4_r0.75_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r1_jump.mp4" poster="posters/ctrl_l4_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r1.5_jump.mp4" poster="posters/ctrl_l4_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/ctrl_l4_r2_jump.mp4" poster="posters/ctrl_l4_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="morph">
+    <h2>形態のみの進化</h2>
+    <p>形態は変異させますが、制御の重みを受け継ぎません。各世代でランダムな重みから学習します。動画は 47 本です。</p>
+    <div class="grid">
+      <div class="corner">リンク数＼比</div>
+      <div class="col-head">比 0.5</div>
+      <div class="col-head">比 0.75</div>
+      <div class="col-head">比 1</div>
+      <div class="col-head">比 1.5</div>
+      <div class="col-head">比 2</div>
+      <div class="row-head">1 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l1_r0.5_walk.mp4" poster="posters/morph_l1_r0.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 8）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r0.5_rotate.mp4" poster="posters/morph_l1_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/morph_l1_r0.75_walk.mp4" poster="posters/morph_l1_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r0.75_inactive.mp4" poster="posters/morph_l1_r0.75_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/morph_l1_r1_walk.mp4" poster="posters/morph_l1_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 6）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r1_jump.mp4" poster="posters/morph_l1_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r1_inactive.mp4" poster="posters/morph_l1_r1_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l1_r1.5_walk.mp4" poster="posters/morph_l1_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 1 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/morph_l1_r2_walk.mp4" poster="posters/morph_l1_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 6）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r2_jump.mp4" poster="posters/morph_l1_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 2）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l1_r2_inactive.mp4" poster="posters/morph_l1_r2_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">2 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l2_r0.5_walk.mp4" poster="posters/morph_l2_r0.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r0.5_jump.mp4" poster="posters/morph_l2_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r0.5_inactive.mp4" poster="posters/morph_l2_r0.5_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/morph_l2_r0.75_walk.mp4" poster="posters/morph_l2_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 7）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r0.75_inactive.mp4" poster="posters/morph_l2_r0.75_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 2）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1_walk.mp4" poster="posters/morph_l2_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 8）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1_inactive.mp4" poster="posters/morph_l2_r1_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1.5_walk.mp4" poster="posters/morph_l2_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1.5_rotate.mp4" poster="posters/morph_l2_r1.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1.5_jump.mp4" poster="posters/morph_l2_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r1.5_inactive.mp4" poster="posters/morph_l2_r1.5_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 4）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 2 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/morph_l2_r2_walk.mp4" poster="posters/morph_l2_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 2）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r2_rotate.mp4" poster="posters/morph_l2_r2_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l2_r2_jump.mp4" poster="posters/morph_l2_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 6）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">3 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.5_walk.mp4" poster="posters/morph_l3_r0.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.5_rotate.mp4" poster="posters/morph_l3_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 4）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.5_jump.mp4" poster="posters/morph_l3_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 4）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.75_walk.mp4" poster="posters/morph_l3_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.75_rotate.mp4" poster="posters/morph_l3_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r0.75_jump.mp4" poster="posters/morph_l3_r0.75_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 3）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/morph_l3_r1_walk.mp4" poster="posters/morph_l3_r1_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 4）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r1_jump.mp4" poster="posters/morph_l3_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 5）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l3_r1.5_walk.mp4" poster="posters/morph_l3_r1.5_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 2）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r1.5_jump.mp4" poster="posters/morph_l3_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 7）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 3 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/morph_l3_r2_walk.mp4" poster="posters/morph_l3_r2_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l3_r2_jump.mp4" poster="posters/morph_l3_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 8）</figcaption>
+        </figure>
+      </div>
+      <div class="row-head">4 本</div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.5_rotate.mp4" poster="posters/morph_l4_r0.5_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 5）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.5_jump.mp4" poster="posters/morph_l4_r0.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 3）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.5_inactive.mp4" poster="posters/morph_l4_r0.5_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 0.75</p>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.75_walk.mp4" poster="posters/morph_l4_r0.75_walk.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk walk"></span>Walk（9 試行中 1）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.75_rotate.mp4" poster="posters/morph_l4_r0.75_rotate.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk rotate"></span>Rotate（9 試行中 5）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l4_r0.75_jump.mp4" poster="posters/morph_l4_r0.75_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 3）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1</p>
+        <figure class="clip">
+          <video src="videos/morph_l4_r1_jump.mp4" poster="posters/morph_l4_r1_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 1.5</p>
+        <figure class="clip">
+          <video src="videos/morph_l4_r1.5_jump.mp4" poster="posters/morph_l4_r1.5_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 8）</figcaption>
+        </figure>
+        <figure class="clip">
+          <video src="videos/morph_l4_r1.5_inactive.mp4" poster="posters/morph_l4_r1.5_inactive.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk inactive"></span>動かない（9 試行中 1）</figcaption>
+        </figure>
+      </div>
+      <div class="cell">
+        <p class="cell-head">初期のリンク数 4 本・長さの比 2</p>
+        <figure class="clip">
+          <video src="videos/morph_l4_r2_jump.mp4" poster="posters/morph_l4_r2_jump.jpg" preload="none" controls playsinline muted loop width="640" height="400"></video>
+          <figcaption><span class="mk jump"></span>Jump（9 試行中 9）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

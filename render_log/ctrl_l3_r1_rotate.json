@@ -1,0 +1,25 @@
+{
+ "name": "ctrl_l3_r1_rotate",
+ "run": "leg_3_100_0706143743_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_rotate",
+ "mode": "rotate",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 37.061901855243214,
+  "rise": 3.807502228574479,
+  "abs_turns": 56.865796342629324,
+  "steps": 104,
+  "ep_mode": "rotate"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 37.061901855243214,
+   "rise": 3.807502228574479,
+   "abs_turns": 56.865796342629324,
+   "steps": 104,
+   "ep_mode": "rotate"
+  }
+ ],
+ "csv_ep_modes_42_46": "rotate rotate fall rotate rotate"
+}

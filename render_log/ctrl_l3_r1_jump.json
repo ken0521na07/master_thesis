@@ -1,0 +1,41 @@
+{
+ "name": "ctrl_l3_r1_jump",
+ "run": "leg_3_100_0706112239_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump",
+ "mode": "jump",
+ "seed": 46,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 56.57516143610689,
+  "rise": 1.856317342478704,
+  "abs_turns": 11.10236677211326,
+  "steps": 374,
+  "ep_mode": "jump"
+ },
+ "tried": [
+  {
+   "seed": 43,
+   "x": 34.45164982692059,
+   "rise": 0.16625465807564876,
+   "abs_turns": 1.1654242287677534,
+   "steps": 186,
+   "ep_mode": "rotate"
+  },
+  {
+   "seed": 45,
+   "x": 87.39822731927637,
+   "rise": 0.14285061728623516,
+   "abs_turns": 0.6382447296188108,
+   "steps": 456,
+   "ep_mode": "walk"
+  },
+  {
+   "seed": 46,
+   "x": 56.57516143610689,
+   "rise": 1.856317342478704,
+   "abs_turns": 11.10236677211326,
+   "steps": 374,
+   "ep_mode": "jump"
+  }
+ ],
+ "csv_ep_modes_42_46": "walk jump walk jump jump"
+}

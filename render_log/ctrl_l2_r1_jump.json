@@ -1,0 +1,57 @@
+{
+ "name": "ctrl_l2_r1_jump",
+ "run": "leg_2_100_0705221012_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk",
+ "mode": "jump",
+ "seed": 42,
+ "seed_fallback": true,
+ "rendered": {
+  "x": 41.983415990771945,
+  "rise": 1.0468578576453553,
+  "abs_turns": 0.78581331131375,
+  "steps": 166,
+  "ep_mode": "walk"
+ },
+ "tried": [
+  {
+   "seed": 43,
+   "x": 37.92325867343968,
+   "rise": 0.6602945565391938,
+   "abs_turns": 0.7693489194406615,
+   "steps": 166,
+   "ep_mode": "walk"
+  },
+  {
+   "seed": 45,
+   "x": 38.09741763233807,
+   "rise": 1.0082925881930647,
+   "abs_turns": 0.7396105796986886,
+   "steps": 165,
+   "ep_mode": "walk"
+  },
+  {
+   "seed": 42,
+   "x": 41.983415990771945,
+   "rise": 1.0468578576453553,
+   "abs_turns": 0.78581331131375,
+   "steps": 166,
+   "ep_mode": "walk"
+  },
+  {
+   "seed": 44,
+   "x": 32.402089119906975,
+   "rise": 0.6536684438577567,
+   "abs_turns": 0.41877175429471997,
+   "steps": 202,
+   "ep_mode": "walk"
+  },
+  {
+   "seed": 46,
+   "x": 1.6498649460063075,
+   "rise": 0.032972652167672534,
+   "abs_turns": 0.8515130355482855,
+   "steps": 19,
+   "ep_mode": "fall"
+  }
+ ],
+ "csv_ep_modes_42_46": "walk jump walk jump fall"
+}

@@ -1,0 +1,25 @@
+{
+ "name": "morph_l2_r1_inactive",
+ "run": "leg_2_100_0615234827_fw0.9_aw0.1_cw5.0_pop32_morphonly_inactive",
+ "mode": "inactive",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 0.2421414298535008,
+  "rise": 0.0,
+  "abs_turns": 0.2576581309566068,
+  "steps": 1000,
+  "ep_mode": "inactive"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 0.2421414298535008,
+   "rise": 0.0,
+   "abs_turns": 0.2576581309566068,
+   "steps": 1000,
+   "ep_mode": "inactive"
+  }
+ ],
+ "csv_ep_modes_42_46": "inactive inactive inactive inactive inactive"
+}

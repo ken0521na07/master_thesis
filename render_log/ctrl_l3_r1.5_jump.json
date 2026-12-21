@@ -1,0 +1,25 @@
+{
+ "name": "ctrl_l3_r1.5_jump",
+ "run": "leg_3_150_0703105121_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_jump",
+ "mode": "jump",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 78.39627296655382,
+  "rise": 13.494503814866789,
+  "abs_turns": 24.385767743008067,
+  "steps": 158,
+  "ep_mode": "jump"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 78.39627296655382,
+   "rise": 13.494503814866789,
+   "abs_turns": 24.385767743008067,
+   "steps": 158,
+   "ep_mode": "jump"
+  }
+ ],
+ "csv_ep_modes_42_46": "jump jump jump jump jump"
+}

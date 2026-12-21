@@ -1,0 +1,190 @@
+/* 白地に黒い文字、細い罫線だけの簡素な見た目。外部のフォントや画像は使わない。 */
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #111;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+header,
+main {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header {
+  padding-top: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+h1 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 40px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #ccc;
+}
+
+h3 {
+  font-size: 1rem;
+  margin: 20px 0 4px;
+}
+
+p,
+ul,
+dl {
+  margin: 0 0 12px;
+}
+
+#about {
+  max-width: 52em;
+}
+
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin: 0 0 8px 1.5em;
+}
+
+nav a {
+  margin-right: 1.2em;
+  color: #0645ad;
+}
+
+/* 移動様式の色の印（論文の図と同じ色） */
+.mk {
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.3em;
+  vertical-align: 0;
+}
+
+.mk.walk { background: #1E88E5; }
+.mk.rotate { background: #FF6D00; }
+.mk.jump { background: #00A65A; }
+.mk.inactive { background: #9E9E9E; }
+
+.legend .mk {
+  margin-left: 0.8em;
+}
+
+.legend .mk:first-child {
+  margin-left: 0;
+}
+
+/* 初期形態の格子：行＝初期のリンク数、列＝胴体とリンクの長さの比（論文のバブル図と同じ並び） */
+.grid {
+  display: grid;
+  grid-template-columns: 3.5em repeat(5, minmax(0, 1fr));
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+}
+
+.grid > div {
+  border-right: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+  padding: 6px;
+  min-width: 0;
+}
+
+.corner,
+.col-head,
+.row-head {
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.col-head {
+  text-align: center;
+}
+
+.row-head {
+  text-align: center;
+}
+
+.cell-head {
+  display: none;
+  margin: 0 0 4px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+figure.clip {
+  margin: 0 0 8px;
+}
+
+figure.clip:last-child {
+  margin-bottom: 0;
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid #e2e2e2;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  margin-top: 2px;
+}
+
+/* 幅が狭い画面：格子をやめ、初期形態ごとに縦に並べる */
+@media (max-width: 1000px) {
+  .grid {
+    display: block;
+    border: 0;
+  }
+
+  .corner,
+  .col-head,
+  .row-head {
+    display: none;
+  }
+
+  .grid > div.cell {
+    border: 0;
+    border-top: 1px solid #ccc;
+    padding: 12px 0;
+  }
+
+  .cell-head {
+    display: block;
+  }
+}
+
+/* 中くらいの幅：1 つの初期形態の中で動画を 2 列に並べる */
+@media (min-width: 600px) and (max-width: 1000px) {
+  .cell {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 12px;
+  }
+
+  .cell-head {
+    grid-column: 1 / -1;
+  }
+
+  figure.clip {
+    margin-bottom: 8px;
+  }
+}

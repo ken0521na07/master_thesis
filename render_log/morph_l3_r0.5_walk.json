@@ -1,0 +1,25 @@
+{
+ "name": "morph_l3_r0.5_walk",
+ "run": "leg_3_50_0616191120_fw0.9_aw0.1_cw5.0_pop32_morphonly_walk",
+ "mode": "walk",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 6.20442723062072,
+  "rise": 0.0,
+  "abs_turns": 0.6168184223495906,
+  "steps": 104,
+  "ep_mode": "walk"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 6.20442723062072,
+   "rise": 0.0,
+   "abs_turns": 0.6168184223495906,
+   "steps": 104,
+   "ep_mode": "walk"
+  }
+ ],
+ "csv_ep_modes_42_46": "walk inactive inactive rotate walk"
+}

@@ -1,0 +1,25 @@
+{
+ "name": "coevo_l3_r2_jump",
+ "run": "leg_3_200_0604175547_fw0.9_aw0.1_cw5.0_pop32_jump",
+ "mode": "jump",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 63.158417925148434,
+  "rise": 21.361888341473197,
+  "abs_turns": 16.654364378651962,
+  "steps": 109,
+  "ep_mode": "jump"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 63.158417925148434,
+   "rise": 21.361888341473197,
+   "abs_turns": 16.654364378651962,
+   "steps": 109,
+   "ep_mode": "jump"
+  }
+ ],
+ "csv_ep_modes_42_46": "jump jump jump jump jump"
+}

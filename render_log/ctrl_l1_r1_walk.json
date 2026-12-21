@@ -1,0 +1,25 @@
+{
+ "name": "ctrl_l1_r1_walk",
+ "run": "leg_1_100_0712022714_fw0.9_aw0.1_cw5.0_pop32_ctrlonly_walk",
+ "mode": "walk",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 185.35669655137568,
+  "rise": 0.0,
+  "abs_turns": 0.21988763047007834,
+  "steps": 1000,
+  "ep_mode": "walk"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 185.35669655137568,
+   "rise": 0.0,
+   "abs_turns": 0.21988763047007834,
+   "steps": 1000,
+   "ep_mode": "walk"
+  }
+ ],
+ "csv_ep_modes_42_46": "walk fall walk walk walk"
+}

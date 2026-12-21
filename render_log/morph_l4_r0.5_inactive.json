@@ -1,0 +1,25 @@
+{
+ "name": "morph_l4_r0.5_inactive",
+ "run": "leg_4_50_0612212054_fw0.9_aw0.1_cw5.0_pop32_morphonly_rotate",
+ "mode": "inactive",
+ "seed": 42,
+ "seed_fallback": false,
+ "rendered": {
+  "x": 0.4290153489930092,
+  "rise": 1.4528572745630854,
+  "abs_turns": 12.02027564480675,
+  "steps": 62,
+  "ep_mode": "inactive"
+ },
+ "tried": [
+  {
+   "seed": 42,
+   "x": 0.4290153489930092,
+   "rise": 1.4528572745630854,
+   "abs_turns": 12.02027564480675,
+   "steps": 62,
+   "ep_mode": "inactive"
+  }
+ ],
+ "csv_ep_modes_42_46": "inactive rotate inactive fall rotate"
+}
