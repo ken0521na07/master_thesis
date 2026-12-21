@@ -148,6 +148,12 @@ figcaption {
   margin-top: 2px;
 }
 
+/* 判定と動画のエピソードが一致しない場合の注記 */
+figcaption .note {
+  font-size: 0.75rem;
+  color: #666;
+}
+
 /* 幅が狭い画面：格子をやめ、初期形態ごとに縦に並べる */
 @media (max-width: 1000px) {
   .grid {
